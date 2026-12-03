@@ -1,0 +1,25 @@
+# DissTraqt — Runtime Requirements
+# Install with: pip install -r requirements.txt
+
+# Web dashboard & API
+Flask==3.1.3
+flask-cors==6.0.5
+requests==2.33.1
+Pillow==12.2.0
+
+# Computer vision & math
+opencv-python==4.13.0.92
+numpy==2.4.6
+scipy==1.17.1
+
+# GPU inference (DirectML for Windows GPU)
+onnxruntime-directml==1.24.4
+
+# Face mesh & pose analysis
+mediapipe==1.0.1
+
+# Fallback YOLO / ByteTrack runtime
+ultralytics==8.4.142
+torch==2.14.0
+torchvision==0.29.0
+PyYAML==6.0.3
